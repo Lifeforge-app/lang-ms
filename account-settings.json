@@ -10,7 +10,8 @@
       "password": "Kata Laluan",
       "dateOfBirth": "Tarikh Lahir",
       "twoFA": "Pengesahan Dua Faktor",
-      "oauth": "Pembekal OAuth"
+      "oauth": "Pembekal OAuth",
+      "scanToLogin": "Log Masuk Imbas"
     },
     "desc": {
       "profilePicture": "Muat naik gambar profil untuk memperibadikan akaun anda.",
@@ -20,7 +21,8 @@
       "password": "Tetapkan kata laluan yang kuat untuk melindungi akaun anda.",
       "dateOfBirth": "Tetapkan tarikh lahir anda, dan kami akan memberi anda kejutan!",
       "twoFA": "Aktifkan pengesahan dua faktor semasa masuk ke dalam sistem.",
-      "oauth": "Konfigurasikan penyedia OAuth untuk membolehkan log masuk pihak ketiga."
+      "oauth": "Konfigurasikan penyedia OAuth untuk membolehkan log masuk pihak ketiga.",
+      "scanToLogin": "Benarkan log masuk dengan mengimbas kod QR daripada peranti yang telah disahkan."
     },
     "empty": "Tidak Ditentukan"
   },
