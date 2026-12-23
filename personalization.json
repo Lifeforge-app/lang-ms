@@ -74,7 +74,8 @@
       "displayName": "Nama Paparan",
       "fontFamily": "Keluarga Fon",
       "fontWeight": "Ketebalan Fon",
-      "fontFile": "Fail Fon"
+      "fontFile": "Fail Fon",
+      "previewText": "Teks Pratonton"
     },
     "modals": {
       "fontFamilySelector": "Pemilih Keluarga Fon",
@@ -155,5 +156,9 @@
     "colorHex": "Kod Warna Hex"
   },
   "notApplicable": "Tidak Berkenaan",
-  "unsupportedModulesWarning": "Modul berikut tidak menyokong bahasa yang dipilih:"
+  "unsupportedModulesWarning": "Modul berikut tidak menyokong bahasa yang dipilih:",
+  "applyThemeToLoginSelector": {
+    "title": "Gunakan Tema pada Halaman Log Masuk",
+    "desc": "Gunakan rupa dan bahasa pilihan anda pada halaman log masuk."
+  }
 }

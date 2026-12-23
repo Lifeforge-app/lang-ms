@@ -11,7 +11,15 @@
       "dateOfBirth": "Tarikh Lahir",
       "twoFA": "Pengesahan Dua Faktor",
       "oauth": "Pembekal OAuth",
-      "scanToLogin": "Log Masuk Imbas"
+      "scanToLogin": "Log Masuk Imbas",
+      "smtpHost": "Hos SMTP",
+      "smtpPort": "Port SMTP",
+      "smtpSecure": "Sambungan Selamat",
+      "smtpUsername": "Nama Pengguna SMTP",
+      "smtpPassword": "Kata Laluan SMTP",
+      "smtpFromName": "Nama Pengirim",
+      "smtpFromEmail": "E-mel Pengirim",
+      "smtpActions": "Simpan & Uji"
     },
     "desc": {
       "profilePicture": "Muat naik gambar profil untuk memperibadikan akaun anda.",
@@ -22,7 +30,16 @@
       "dateOfBirth": "Tetapkan tarikh lahir anda, dan kami akan memberi anda kejutan!",
       "twoFA": "Aktifkan pengesahan dua faktor semasa masuk ke dalam sistem.",
       "oauth": "Konfigurasikan penyedia OAuth untuk membolehkan log masuk pihak ketiga.",
-      "scanToLogin": "Benarkan log masuk dengan mengimbas kod QR daripada peranti yang telah disahkan."
+      "scanToLogin": "Benarkan log masuk dengan mengimbas kod QR daripada peranti yang telah disahkan.",
+      "passwordReset": "Hantar pautan set semula kata laluan ke e-mel akaun untuk menukar kata laluan anda.",
+      "smtpHost": "Nama hos pelayan SMTP yang digunakan untuk menghantar e-mel.",
+      "smtpPort": "Port pelayan SMTP mendengar, biasanya 587 atau 465.",
+      "smtpSecure": "Dayakan TLS tersirat, biasanya digunakan dengan port 465. Biarkan tidak aktif untuk STARTTLS pada port 587.",
+      "smtpUsername": "Nama pengguna yang digunakan untuk mengesahkan dengan pelayan SMTP.",
+      "smtpPassword": "Kata laluan yang berkaitan dengan nama pengguna SMTP.",
+      "smtpFromName": "Nama paparan yang ditunjukkan sebagai pengirim e-mel keluar.",
+      "smtpFromEmail": "Alamat e-mel yang digunakan sebagai pengirim e-mel keluar.",
+      "smtpActions": "Simpan konfigurasi SMTP atau hantar e-mel ujian untuk mengesahkan sambungan."
     },
     "empty": "Tidak Ditentukan"
   },
@@ -55,11 +72,15 @@
     "oauthProvider": {
       "create": "Tambah Pembekal OAuth",
       "update": "Kemas Kini Pembekal OAuth"
-    }
+    },
+    "testSmtp": "Hantar E-mel Ujian"
   },
   "buttons": {
     "changePassword": "Tukar Kata Laluan",
-    "configure": "Konfigurasikan"
+    "configure": "Konfigurasikan",
+    "save": "Simpan",
+    "sendResetEmail": "Hantar E-mel Set Semula",
+    "sendTestEmail": "Hantar E-mel Ujian"
   },
   "inputs": {
     "dateOfBirth": "Tarikh Lahir",
@@ -82,6 +103,39 @@
       "provider": "Pembekal",
       "clientId": "ID Pelanggan",
       "clientSecret": "Rahsia Pelanggan"
+    },
+    "smtpHost": {
+      "label": "Hos SMTP",
+      "placeholder": "smtp.example.com"
+    },
+    "smtpPort": {
+      "label": "Port SMTP",
+      "placeholder": "587"
+    },
+    "smtpSecure": {
+      "label": "Gunakan Sambungan Selamat (TLS/SSL)",
+      "description": "Dayakan TLS tersirat (biasanya port 465). Biarkan tidak aktif untuk STARTTLS pada port 587."
+    },
+    "smtpUsername": {
+      "label": "Nama Pengguna",
+      "placeholder": "Masukkan nama pengguna SMTP"
+    },
+    "smtpPassword": {
+      "label": "Kata Laluan",
+      "placeholder": "Masukkan kata laluan SMTP",
+      "placeholderConfigured": "Biarkan kosong untuk mengekalkan kata laluan yang disimpan"
+    },
+    "smtpFromName": {
+      "label": "Nama Pengirim",
+      "placeholder": "LifeForge"
+    },
+    "smtpFromEmail": {
+      "label": "E-mel Pengirim",
+      "placeholder": "noreply@example.com"
+    },
+    "testRecipient": {
+      "label": "E-mel Penerima",
+      "placeholder": "Masukkan alamat e-mel penerima"
     }
   },
   "messages": {
@@ -92,6 +146,16 @@
     "oauth": {
       "changeConfirm": "Adakah anda pasti mahu menukar kelayakan OAuth?",
       "changeAlert": "Mengemas kini ID dan rahsia pelanggan akan menggantikan yang sedia ada. Tindakan ini tidak boleh diterbalikkan."
+    },
+    "smtp": {
+      "saveSuccess": "Konfigurasi SMTP berjaya disimpan.",
+      "saveError": "Gagal menyimpan konfigurasi SMTP.",
+      "testSuccess": "E-mel ujian berjaya dihantar.",
+      "testError": "Gagal menghantar e-mel ujian."
+    },
+    "passwordReset": {
+      "sent": "Pautan set semula kata laluan telah dihantar ke e-mel akaun.",
+      "error": "Gagal menghantar e-mel set semula kata laluan."
     }
   },
   "misc": {
@@ -102,6 +166,15 @@
   },
   "tabs": {
     "personalInformation": "Maklumat Peribadi",
-    "accountAndSecurity": "Akaun & Keselamatan"
+    "accountAndSecurity": "Akaun & Keselamatan",
+    "smtpConfiguration": "Konfigurasi SMTP"
+  },
+  "validation": {
+    "smtpHostRequired": "Hos SMTP diperlukan",
+    "smtpPortInvalid": "Port mestilah nombor bulat antara 1 dan 65535",
+    "smtpFromEmailRequired": "E-mel pengirim diperlukan",
+    "smtpFromEmailInvalid": "Alamat e-mel tidak sah",
+    "smtpRecipientRequired": "E-mel penerima diperlukan",
+    "smtpRecipientInvalid": "Alamat e-mel tidak sah"
   }
 }

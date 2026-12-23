@@ -275,7 +275,6 @@
     "viewMode": "Lihat sebagai"
   },
   "sidebar": {
-    "categories": {},
     "buttons": {
       "signOut": "Log Keluar",
       "accountSettings": "Tetapan Akaun"
@@ -297,28 +296,7 @@
     "action": {
       "create": "mencipta",
       "update": "mengemas kini",
-      "delete": "memadam",
-      "rename": "menamakan semula",
-      "pin": "pin",
-      "unpin": "nyahpin",
-      "archive": "arkib",
-      "unarchive": "nyaharkib",
-      "remove": "mengeluarkan",
-      "add": "menambah",
-      "save": "menyimpan",
-      "public": "umum",
-      "private": "peribadi",
-      "replace": "menggantikan",
-      "clearMedium": "membersihkan",
-      "thumbnail": "mengemas kini gambar kecil",
-      "generate": "menjana",
-      "cleanedup": "dibersihkan",
-      "summarized": "diringkaskan",
-      "unlock": "membuka kunci",
-      "download": "memuat turun",
-      "NASFilesReady": " Fail sedia untuk dimuat turun. Pergi ke NAS anda.",
-      "addedToFavourites": "ditambah ke kegemaran",
-      "removedFromFavourites": "dikeluarkan dari kegemaran"
+      "delete": "memadam"
     },
     "redirected": "telah dialihkan",
     "redirecting": "mengalihkan...",
@@ -338,7 +316,10 @@
     "or": "atau",
     "buttons": {
       "signIn": "Log Masuk",
-      "proceed": "Teruskan"
+      "proceed": "Teruskan",
+      "forgotPassword": "Lupa kata laluan?",
+      "resetPassword": "Set Semula Kata Laluan",
+      "backToSignIn": "Kembali ke Log Masuk"
     },
     "inputs": {
       "emailOrUsername": {
@@ -400,7 +381,9 @@
       "quotaExceeded": "Jumlah percubaan maksimum telah dicapai. Sila cuba lagi kemudian.",
       "unknownError": "Ralat yang tidak diketahui. Sila cuba lagi nanti.",
       "invalidLoginAttempt": "Percubaan log masuk tidak sah. Sila cuba lagi.",
-      "userCreated": "Akaun berjaya dibuat! Selamat datang ke LifeForge."
+      "userCreated": "Akaun berjaya dibuat! Selamat datang ke LifeForge.",
+      "passwordResetSent": "Pautan set semula kata laluan telah dihantar ke e-mel akaun.",
+      "passwordResetInvalid": "Pautan set semula ini tidak sah atau telah tamat tempoh. Sila minta yang baharu."
     },
     "qrLogin": {
       "title": "Imbas untuk Log Masuk",
@@ -420,6 +403,14 @@
       "sessionNotFound": "Sesi tidak dijumpai atau tamat tempoh",
       "alreadyApproved": "Sesi telah diluluskan",
       "close": "Tutup"
+    },
+    "resetPassword": {
+      "title": "Set Semula Kata Laluan Anda",
+      "desc": "Pilih kata laluan baharu untuk akaun anda.",
+      "invalidTitle": "Pautan Set Semula Tidak Sah",
+      "invalidDesc": "Pautan set semula kata laluan ini tidak sah atau telah tamat tempoh.",
+      "successTitle": "Kata Laluan Ditetapkan Semula",
+      "successDesc": "Kata laluan anda telah dikemas kini. Anda kini boleh log masuk dengan kata laluan baharu."
     }
   },
   "vault": {
