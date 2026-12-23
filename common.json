@@ -1,6 +1,7 @@
 {
   "buttons": {
     "create": "Cipta",
+    "createAll": "Cipta Semua",
     "update": "Kemas kini",
     "edit": "Sunting",
     "rename": "Namakan semula",
