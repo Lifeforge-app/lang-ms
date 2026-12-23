@@ -417,7 +417,8 @@
       "scanQRCode": "Imbas Kod QR untuk Log Masuk",
       "invalidQR": "Kod QR tidak sah",
       "sessionNotFound": "Sesi tidak dijumpai atau tamat tempoh",
-      "alreadyApproved": "Sesi telah diluluskan"
+      "alreadyApproved": "Sesi telah diluluskan",
+      "close": "Tutup"
     }
   },
   "vault": {
