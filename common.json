@@ -385,25 +385,6 @@
       "passwordResetSent": "Pautan set semula kata laluan telah dihantar ke e-mel akaun.",
       "passwordResetInvalid": "Pautan set semula ini tidak sah atau telah tamat tempoh. Sila minta yang baharu."
     },
-    "qrLogin": {
-      "title": "Imbas untuk Log Masuk",
-      "description": "Log masuk ke akaun anda menggunakan peranti lain.",
-      "expired": "Kod QR tamat tempoh",
-      "clickToRefresh": "Klik untuk muat semula",
-      "approved": "Log masuk diluluskan! Mengalihkan...",
-      "waiting": "Menunggu kelulusan...",
-      "approvalTitle": "Luluskan Log Masuk",
-      "approvalDescription": "Peranti meminta untuk log masuk ke akaun anda",
-      "browserInfo": "Maklumat Peranti",
-      "approve": "Luluskan Log Masuk",
-      "deny": "Tolak",
-      "success": "Log masuk berjaya diluluskan",
-      "scanQRCode": "Imbas Kod QR untuk Log Masuk",
-      "invalidQR": "Kod QR tidak sah",
-      "sessionNotFound": "Sesi tidak dijumpai atau tamat tempoh",
-      "alreadyApproved": "Sesi telah diluluskan",
-      "close": "Tutup"
-    },
     "resetPassword": {
       "title": "Set Semula Kata Laluan Anda",
       "desc": "Pilih kata laluan baharu untuk akaun anda.",
